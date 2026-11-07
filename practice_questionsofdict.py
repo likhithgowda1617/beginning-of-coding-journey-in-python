@@ -1,3 +1,5 @@
+
+#“uncomment one block at a time to run it”
 #1.
 # dict1={
 #     "table":"a piece of furniture" +" " "or"" " "list of facts & figures",

@@ -1,5 +1,7 @@
 #sets are mutable, unordered collections of unique elements. They are defined using curly braces {} or the set() constructor.
 #elements of set are immutable, meaning they cannot be changed after creation. However, the set itself can be modified by adding or removing elements.
+
+#“uncomment one block at a time to run it”
 # set1=set()
 # set1.add(1)
 # set1.add(2)
