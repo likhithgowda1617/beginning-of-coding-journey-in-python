@@ -1,20 +1,50 @@
 # beginning-of-coding-journey-in-python
-<br>
+
 Author: Likhith Gowda
-<br> 
+
 # Python Fundamentals & Logic Practice
 
-Core Python scripts exploring conditional statements, looping constructs, and fundamental mathematical algorithms.
+A collection of Python scripts covering core syntax, conditional logic, loops, mathematical algorithms, strings, and built-in data structures (`list`, `tuple`, `dict`, `set`).
 
 ## 📂 Repository Contents
 
+### Basics, Formatting & Conditionals
 | Script | Concepts Covered |
 | :--- | :--- |
-| `prime_no.py` & `prime_no2.py` | Prime number checking algorithms and optimization |
-| `factorial.py` | Iterative/recursive computation |
-| `number_pattern.py` | Nested loops and console output formatting |
-| `ternary_operator.py` & `clever_if.py` | Pythonic conditional expressions |
-| `payableamt_tent.py` | Practical arithmetic calculation program |
+| `usage_of_sep&end.py` | Customizing `print()` output with `sep` and `end` |
+| `formatting.py` | String interpolation and debugging with f-strings (`f"{a=}"`) |
+| `ternary_operator.py` | Inline `if` / `else` conditional expressions |
+| `clever_if.py` | Tuple-indexed conditional expression for tax calculation |
+| `greatest_of_3nos.py` | Finding the largest of three numbers using `if` / `elif` / `else` |
+| `basic_calculator.py` | Function-based arithmetic calculator (`+`, `-`, `*`, `/`) with zero-division handling |
+
+### Loops, Math & Patterns
+| Script | Concepts Covered |
+| :--- | :--- |
+| `loops.py` | Reading elements into a list and iterating with `for` loops |
+| `number_pattern.py` | Incremental number pattern using nested `for` and `while` loops |
+| `factorial.py` | Iterative factorial calculation with input validation |
+| `prime_no.py` | Prime number checker for a user-supplied integer |
+| `prime_no2.py` | Generating and counting prime numbers from `2` to `50` |
+| `payableamt_tent.py` | Cylinder + cone surface area calculation and total cost with 18% GST |
+
+### Strings, Lists & Tuples
+| Script | Concepts Covered |
+| :--- | :--- |
+| `slicing_program.py` | Positive and negative string slicing |
+| `usage_stringfunc.py` | String methods (`endswith`, `capitalize`, `replace`, `find`, `count`) |
+| `usage_list_operations.py` | List methods (`append`, `sort`, `insert`, `pop`, `reverse`, `remove`, `copy`) and palindrome check |
+| `other_usage_of_list.py` | `map()` input parsing and list comprehensions *(commented practice blocks)* |
+| `usage_tuple.py` | Tuple methods (`index`, `count`) |
+
+### Dictionaries & Sets
+| Script | Concepts Covered |
+| :--- | :--- |
+| `usage_dictinories.py` | Creating, modifying, and adding dictionary entries |
+| `nested_dictionaries.py` | Accessing keys inside nested dictionaries |
+| `dictionary_methods.py` | Dictionary methods (`keys`, `values`, `items`, `get`, `update`) *(commented practice blocks)* |
+| `practice_questionsofdict.py` | Dictionary and set exercises (word meanings, unique subjects count, subject marks) *(commented practice blocks)* |
+| `set.py` | Set properties, `add`, `pop`, `union`, and `intersection` *(commented practice blocks)* |
 
 ## 🛠️ Environment
 - **Language:** Python 3
