@@ -36,6 +36,7 @@ A collection of Python scripts covering core syntax, conditional logic, loops, m
 | `usage_list_operations.py` | List methods (`append`, `sort`, `insert`, `pop`, `reverse`, `remove`, `copy`) and palindrome check |
 | `other_usage_of_list.py` | `map()` input parsing and list comprehensions *(commented practice blocks)* |
 | `usage_tuple.py` | Tuple methods (`index`, `count`) |
+| `usage_of_functions.py` | Def length(a): |
 
 ### Dictionaries & Sets
 | Script | Concepts Covered |
