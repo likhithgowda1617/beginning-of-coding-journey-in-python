@@ -29,6 +29,7 @@ A collection of Python scripts covering core syntax, conditional logic, loops, m
 | `prime_no.py` | Prime number checker for a user-supplied integer |
 | `prime_no2.py` | Generating and counting prime numbers from `2` to `50` |
 | `payableamt_tent.py` | Cylinder + cone surface area calculation and total cost with 18% GST |
+| `OOPS_part1.py` | Class: |
 
 ### Strings, Lists & Tuples
 | Script | Concepts Covered |
