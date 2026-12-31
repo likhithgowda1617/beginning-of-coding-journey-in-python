@@ -17,6 +17,8 @@ A collection of Python scripts covering core syntax, conditional logic, loops, m
 | `clever_if.py` | Tuple-indexed conditional expression for tax calculation |
 | `greatest_of_3nos.py` | Finding the largest of three numbers using `if` / `elif` / `else` |
 | `basic_calculator.py` | Function-based arithmetic calculator (`+`, `-`, `*`, `/`) with zero-division handling |
+| `I_O__functions.py` | I o  functions practice script |
+| `recursion.py` | Applications of recursion: |
 
 ### Loops, Math & Patterns
 | Script | Concepts Covered |
@@ -37,6 +39,8 @@ A collection of Python scripts covering core syntax, conditional logic, loops, m
 | `other_usage_of_list.py` | `map()` input parsing and list comprehensions *(commented practice blocks)* |
 | `usage_tuple.py` | Tuple methods (`index`, `count`) |
 | `usage_of_functions.py` | Def length(a): |
+| `import.py` | Import practice script |
+| `usage_of_io_functions.py` | Usage of io functions practice script |
 
 ### Dictionaries & Sets
 | Script | Concepts Covered |

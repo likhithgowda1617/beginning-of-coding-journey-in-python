@@ -1,0 +1,23 @@
+f=open(r"C:\Users\hrshr\Downloads\gitdemo\myfolder\file1.txt","r")
+# data=f.read()
+# print(data)
+data=f.readline()
+print(data)
+data1=f.readline()
+print(data1)
+print(type(data))
+f.close()
+
+# f=open("myfolder/file2.txt","a")
+# f.write("Hi 2027 we're coming\nmiss you 2026")
+# f.close()
+ 
+f=open("myfolder/file2.txt","r+")
+f.write("Yo!")
+print(f.read())
+f.close()
+
+f=open("myfolder/file3.txt","a+")
+# f.write("Yo!")
+print(f.read())
+f.close()
