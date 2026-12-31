@@ -4,7 +4,7 @@ Author: Likhith Gowda
 
 # Python Fundamentals & Logic Practice
 
-A collection of Python scripts covering core syntax, conditional logic, loops, mathematical algorithms, strings, and built-in data structures (`list`, `tuple`, `dict`, `set`).
+A collection of Python scripts covering core syntax, conditional logic, loops, mathematical algorithms, strings, built-in data structures (`list`, `tuple`, `dict`, `set`), functions, recursion, file I/O, modules, and OOP basics.
 
 ## 📂 Repository Contents
 
@@ -17,8 +17,6 @@ A collection of Python scripts covering core syntax, conditional logic, loops, m
 | `clever_if.py` | Tuple-indexed conditional expression for tax calculation |
 | `greatest_of_3nos.py` | Finding the largest of three numbers using `if` / `elif` / `else` |
 | `basic_calculator.py` | Function-based arithmetic calculator (`+`, `-`, `*`, `/`) with zero-division handling |
-| `I_O__functions.py` | I o  functions practice script |
-| `recursion.py` | Applications of recursion: |
 
 ### Loops, Math & Patterns
 | Script | Concepts Covered |
@@ -29,7 +27,6 @@ A collection of Python scripts covering core syntax, conditional logic, loops, m
 | `prime_no.py` | Prime number checker for a user-supplied integer |
 | `prime_no2.py` | Generating and counting prime numbers from `2` to `50` |
 | `payableamt_tent.py` | Cylinder + cone surface area calculation and total cost with 18% GST |
-| `OOPS_part1.py` | Class: |
 
 ### Strings, Lists & Tuples
 | Script | Concepts Covered |
@@ -39,9 +36,6 @@ A collection of Python scripts covering core syntax, conditional logic, loops, m
 | `usage_list_operations.py` | List methods (`append`, `sort`, `insert`, `pop`, `reverse`, `remove`, `copy`) and palindrome check |
 | `other_usage_of_list.py` | `map()` input parsing and list comprehensions *(commented practice blocks)* |
 | `usage_tuple.py` | Tuple methods (`index`, `count`) |
-| `usage_of_functions.py` | Def length(a): |
-| `import.py` | Import practice script |
-| `usage_of_io_functions.py` | Usage of io functions practice script |
 
 ### Dictionaries & Sets
 | Script | Concepts Covered |
@@ -51,6 +45,24 @@ A collection of Python scripts covering core syntax, conditional logic, loops, m
 | `dictionary_methods.py` | Dictionary methods (`keys`, `values`, `items`, `get`, `update`) *(commented practice blocks)* |
 | `practice_questionsofdict.py` | Dictionary and set exercises (word meanings, unique subjects count, subject marks) *(commented practice blocks)* |
 | `set.py` | Set properties, `add`, `pop`, `union`, and `intersection` *(commented practice blocks)* |
+
+### Functions & Recursion
+| Script | Concepts Covered |
+| :--- | :--- |
+| `usage_of_functions.py` | Functions for list length, printing list elements, and USD-to-INR currency conversion *(includes commented practice blocks)* |
+| `recursion.py` | Recursive function to print list elements (city names) and display the list length |
+
+### File I/O & Modules
+| Script | Concepts Covered |
+| :--- | :--- |
+| `I_O__functions.py` | File handling with `open()`, `readline()`, and `r+` / `a+` modes *(includes commented practice blocks)* |
+| `usage_of_io_functions.py` | File I/O using `with open()`, replacing text (`"Java"` to `"Python"`), and searching for a word (`"learning"`) |
+| `import.py` | Importing the `os` module and deleting a file with `os.remove()` |
+
+### Object-Oriented Programming (OOP)
+| Script | Concepts Covered |
+| :--- | :--- |
+| `OOPS_part1.py` | Basics of classes and objects (`Car` class with attributes and instance creation; commented `Student` example) |
 
 ## 🛠️ Environment
 - **Language:** Python 3
